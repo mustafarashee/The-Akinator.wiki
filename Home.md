@@ -1,1 +1,1 @@
-**__**Welcome to the Akinator.
+_In  case you haven’t heard of it, Akinator, the web genie, is the name of an online game that has gone viral on social media in recent days.  In this game, you think of a prominent person, celebrity, or even fictional character, and Akinator will ask you a series of questions, after which  it will nearly always guess the exact person you have in mind._
