@@ -1,1 +1,1 @@
-Welcome to the Akinator.![akinator](https://www.google.com.pk/imgres?imgurl=http://dubeat.com/wp-content/uploads/CoverAkinator.jpg&imgrefurl=http://dubeat.com/2015/02/qwerty-genius-genie-akinator-get-free/&h=720&w=1280&tbnid=l51rCbDcFTJYeM:&q=akinator&tbnh=112&tbnw=199&usg=__AyvVB2M4M5IrPpE2p7Fq-gVv7BQ%3D&vet=10ahUKEwiZz6P8i_LbAhVIBiwKHdRDAkMQ_B0I3wEwEw..i&docid=Od8HP5cJ2jpy0M&itg=1&sa=X&ved=0ahUKEwiZz6P8i_LbAhVIBiwKHdRDAkMQ_B0I3wEwEw)
+Welcome to the Akinator.![](https://goo.gl/images/5PxhtT)
